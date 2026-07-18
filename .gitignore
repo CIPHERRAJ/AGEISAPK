@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.apk
+temp_uploaded.apk
+
+# Node / Vite
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# Vercel
+.vercel/

@@ -1,0 +1,6 @@
+flask
+flask-cors
+androguard
+scikit-learn
+joblib
+pandas
