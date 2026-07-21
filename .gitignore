@@ -1,22 +1,93 @@
-# Python
+# ==========================================
+# AegisAPK - Git Ignore Policy
+# Protect Secrets, Environment, and Build Outputs
+# ==========================================
+
+# Secrets, API Keys & Credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+secrets/
+secrets.json
+credentials.json
+*.id_rsa
+id_rsa*
+*.keystore
+*.jks
+
+# Python Artifacts & Cache
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environments
 .venv/
 venv/
 ENV/
 env/
+venv.bak/
+
+# Node & Package Managers
+node_modules/
+**/node_modules/
+**/dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm/
+
+# Vercel & Deployment
+.vercel/
+.vercel
+
+# Temporary Files & Uploaded APKs
 *.apk
 temp_uploaded.apk
+*.tmp
+*.temp
 
-# Node / Vite
-node_modules/
-dist/
-.env
-.env.*
+# OS & Editor Files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 .vscode/
+!.vscode/extensions.json
 .idea/
-
-# Vercel
-.vercel/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
